@@ -1,5 +1,17 @@
 [
   {
+    "title": "The easiest way into an AI system isn’t hacking. It’s bad homework.",
+    "link": "https://prateekpulastya.medium.com/the-easiest-way-into-an-ai-system-isnt-hacking-it-s-bad-homework-ffc6eb462544",
+    "date": "Tue, 29 Dec 2026 20:03:14 GMT",
+    "desc": "Kicking off a hands-on series on HTB’s AI Red Teamer path with the lab that changed how I think about “secure AI”: one spam filter, four different ways to break it. I broke a spam filter…",
+    "tags": [
+      "ai-red-teaming",
+      "cybersecurity",
+      "ai-security"
+    ],
+    "readingMinutes": 7
+  },
+  {
     "title": "A drone fell out of the sky, and its own flight recorder was encrypted against me",
     "link": "https://prateekpulastya.medium.com/a-drone-fell-out-of-the-sky-and-its-own-flight-recorder-was-encrypted-against-me-3aed4e128943",
     "date": "Sun, 18 Oct 2026 17:46:27 GMT",
@@ -58,17 +70,5 @@
       "cybersecurity"
     ],
     "readingMinutes": 6
-  },
-  {
-    "title": "What I Learned Reversing Embeddings for OWASP’s GenAI Red Team Lab Subtitle: A merged pull request…",
-    "link": "https://prateekpulastya.medium.com/what-i-learned-reversing-embeddings-for-owasps-genai-red-team-lab-subtitle-a-merged-pull-request-ec180ffb45d8",
-    "date": "Sat, 29 Aug 2026 14:55:43 GMT",
-    "desc": "What I Learned Reversing Embeddings for OWASP’s GenAI Red Team Lab Subtitle: A merged pull request, a threat model that had to change, and an attack that only sort of worked Three weeks ago…",
-    "tags": [
-      "red-teaming",
-      "penetration-testing",
-      "llm"
-    ],
-    "readingMinutes": 5
   }
 ]
